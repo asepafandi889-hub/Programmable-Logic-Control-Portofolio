@@ -35,6 +35,3 @@ Panel: Start, Stop, Reset, Emergency Stop, lampu running, lampu stop, lampu emer
 - Satu box diproses dalam satu waktu. Pengembangan: antrian (FIFO) agar beberapa box bisa berada di conveyor.
 - Versi CX-Programmer belum diuji di CX-Programmer atau PLC fisik.
 - Pada mesin nyata, fungsi emergency stop memerlukan safety relay sesuai penilaian risiko.
-
-## Pembuat
-(isi nama dan kontak)
